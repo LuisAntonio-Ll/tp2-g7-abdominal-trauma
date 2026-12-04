@@ -1,0 +1,2 @@
+series,erro
+397,"AssertionError('orientacao ambigua (razao 1.071): [((True, True, False, False), 129.5), ((True, False, True, True), 120.9), ((True, False, False, True), 120.6)]')"

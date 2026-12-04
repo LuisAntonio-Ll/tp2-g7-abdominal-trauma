@@ -1,0 +1,13 @@
+modelo,teste,valor,referencia,leitura
+resnet50_ft,massa_fora_corpo_gradcam,0.5068,0.5884,massa do mapa em ar/mesa/bordas vs fracao de area fora do corpo (massa << area = nao usa o fundo)
+resnet50_ft,massa_fora_corpo_oclusao,0.6022,0.5884,massa do mapa em ar/mesa/bordas vs fracao de area fora do corpo (massa << area = nao usa o fundo)
+resnet50_ft,remocao_do_fundo,1.4122,1.7894,|dif escore| medio vs desvio-padrao dos escores; correlacao de Pearson original x sem fundo = 0.491
+resnet50_ft,"ablacao_canal_0_janela_(40, 400)",1.3682,1.7894,|dif escore| medio; Pearson = 0.609
+resnet50_ft,"ablacao_canal_1_janela_(80, 200)",1.2497,1.7894,|dif escore| medio; Pearson = 0.603
+resnet50_ft,"ablacao_canal_2_janela_(-600, 1500)",2.118,1.7894,|dif escore| medio; Pearson = 0.530
+dinov2s_ft,massa_fora_corpo_gradcam,0.5787,0.5884,massa do mapa em ar/mesa/bordas vs fracao de area fora do corpo (massa << area = nao usa o fundo)
+dinov2s_ft,massa_fora_corpo_oclusao,0.5678,0.5884,massa do mapa em ar/mesa/bordas vs fracao de area fora do corpo (massa << area = nao usa o fundo)
+dinov2s_ft,remocao_do_fundo,5.089,5.6813,|dif escore| medio vs desvio-padrao dos escores; correlacao de Pearson original x sem fundo = 0.313
+dinov2s_ft,"ablacao_canal_0_janela_(40, 400)",2.3603,5.6813,|dif escore| medio; Pearson = 0.844
+dinov2s_ft,"ablacao_canal_1_janela_(80, 200)",2.7062,5.6813,|dif escore| medio; Pearson = 0.824
+dinov2s_ft,"ablacao_canal_2_janela_(-600, 1500)",4.489,5.6813,|dif escore| medio; Pearson = 0.417

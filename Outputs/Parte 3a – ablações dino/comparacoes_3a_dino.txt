@@ -1,0 +1,5 @@
+A,B,dif_AUC,IC95,p_bootstrap,p_Holm
+dinov2s__ft_cosine_llrd_r8,dinov2s__ft_const_r8,0.076,"[0.023, 0.130]",0.004,0.016
+dinov2s__ft_const_r8,dinov2s__ft_const,0.001,"[-0.038, 0.038]",0.932,1.000
+dinov2s__ft_const_r8,dinov2s__frozen,-0.077,"[-0.129, -0.025]",0.008,0.024
+dinov2s__ft_cosine_llrd_r8,dinov2s__frozen,-0.0,"[-0.045, 0.041]",0.956,1.000

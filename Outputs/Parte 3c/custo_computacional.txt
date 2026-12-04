@@ -1,0 +1,2 @@
+config,seed,segundos_treino,melhor_val_sub_AUC,params_M,gpu
+resnet50__ft_const_full,0,7852,0.6648,23.5,Tesla T4

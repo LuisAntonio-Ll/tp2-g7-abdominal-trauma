@@ -1,0 +1,3 @@
+config,n_sem,AUC,IC95,BA,AUC_bowel,AUC_extravasation,AUC_kidney,AUC_liver,AUC_spleen
+resnet50__ft_const,3,0.655 +- 0.018,"[0.613, 0.695]",0.496,0.739,0.556,0.638,0.717,0.625
+dinov2s__ft_const,3,0.594 +- 0.045,"[0.556, 0.631]",0.420,0.608,0.557,0.583,0.641,0.581

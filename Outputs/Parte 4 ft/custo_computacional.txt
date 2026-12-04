@@ -1,0 +1,4 @@
+config,seed,segundos_treino,melhor_val_sub_AUC,params_M,gpu
+radimagenet__ft_const_r8,0,1000,0.6994,23.5,Tesla T4
+radimagenet__ft_const_r8,1,966,0.7145,23.5,Tesla T4
+radimagenet__ft_const_r8,2,957,0.692,23.5,Tesla T4

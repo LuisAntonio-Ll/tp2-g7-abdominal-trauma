@@ -1,0 +1,2 @@
+config,n_sem,AUC_val,AUC,IC95,BA,AUC_bowel,AUC_extravasation,AUC_kidney,AUC_liver,AUC_spleen
+resnet50__ft_cosine_full,3,0.6576,0.637 +- 0.025,"[0.600, 0.676]",0.479,0.708,0.569,0.561,0.728,0.618

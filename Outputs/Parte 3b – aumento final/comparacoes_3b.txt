@@ -1,0 +1,15 @@
+familia,A,B,dif_AUC,IC95,p_bootstrap,p_Holm
+ajuste_fino,resnet50__ft_cosine_r8,resnet50__ft_const_r8,-0.01,"[-0.027, 0.006]",0.252,0.756
+ajuste_fino,resnet50__ft_cosine_llrd_r8,resnet50__ft_const_r8,-0.028,"[-0.051, -0.005]",0.014,0.084
+ajuste_fino,resnet50__ft_cosine_llrd_r8,resnet50__ft_cosine_r8,-0.018,"[-0.035, 0.004]",0.082,0.410
+ajuste_fino,resnet50__ft_cosine_gradual_r8,resnet50__ft_const_r8,-0.012,"[-0.047, 0.025]",0.494,0.988
+ajuste_fino,resnet50__ft_cosine_gradual_r8,resnet50__ft_cosine_r8,-0.002,"[-0.030, 0.032]",0.846,0.988
+ajuste_fino,resnet50__ft_cosine_gradual_r8,resnet50__ft_cosine_llrd_r8,0.016,"[-0.006, 0.040]",0.134,0.536
+aumento,resnet50__ft_const_r8_aug-none,resnet50__ft_const_r8,-0.042,"[-0.087, 0.002]",0.064,0.174
+aumento,resnet50__ft_const_r8_aug-alt,resnet50__ft_const_r8,0.0,"[-0.020, 0.020]",0.976,0.976
+aumento,resnet50__ft_const_r8_aug-alt,resnet50__ft_const_r8_aug-none,0.042,"[-0.001, 0.086]",0.058,0.174
+melhor_vs_outros,resnet50__ft_const_r8,resnet50__frozen,0.008,"[-0.040, 0.056]",0.764,1.000
+melhor_vs_outros,resnet50__ft_const_r8,dinov2s__frozen,-0.005,"[-0.053, 0.040]",0.834,1.000
+melhor_vs_outros,resnet50__ft_const_r8,tp1_5cortes,0.125,"[0.062, 0.193]",<0.001,<0.001
+melhor_vs_outros,resnet50__ft_const_r8,tp1_todos_cortes,0.164,"[0.107, 0.223]",<0.001,<0.001
+melhor_vs_outros,resnet50__ft_const_r8,dinov2s__ft_cosine_llrd_r8,-0.005,"[-0.027, 0.016]",0.658,1.000

@@ -1,0 +1,4 @@
+config,seed,segundos_treino,melhor_val_sub_AUC,params_M,gpu
+resnet50__ft_cosine_gradual_full_aug-none,0,6886,0.6363,23.5,Tesla T4
+resnet50__ft_cosine_gradual_full_aug-none,1,6515,0.6383,23.5,Tesla T4
+resnet50__ft_cosine_gradual_full_aug-none,2,6881,0.6338,23.5,Tesla T4

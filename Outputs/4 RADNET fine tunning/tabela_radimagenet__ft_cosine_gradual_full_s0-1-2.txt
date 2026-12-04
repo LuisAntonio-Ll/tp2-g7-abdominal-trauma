@@ -1,0 +1,2 @@
+config,n_sem,AUC_val,AUC,IC95,BA,AUC_bowel,AUC_extravasation,AUC_kidney,AUC_liver,AUC_spleen
+radimagenet__ft_cosine_gradual_full,3,0.6968,0.668 +- 0.005,"[0.634, 0.706]",0.520,0.83,0.55,0.603,0.736,0.621

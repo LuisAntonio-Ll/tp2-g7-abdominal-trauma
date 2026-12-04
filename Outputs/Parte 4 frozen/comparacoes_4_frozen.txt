@@ -1,0 +1,2 @@
+A,B,dif_AUC,IC95,p_bootstrap,p_Holm
+radimagenet__frozen,resnet50__frozen,-0.047,"[-0.118, 0.018]",0.160,0.160

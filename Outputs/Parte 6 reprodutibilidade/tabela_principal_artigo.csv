@@ -1,0 +1,14 @@
+grupo,config,modelo,n_sem,AUC_val,AUC_teste,dp,IC95,BA,AUC_bowel,AUC_extravasation,AUC_kidney,AUC_liver,AUC_spleen
+baseline,trivial,Trivial (prevalencia),1,0.5,0.5,0.0,"[0.500, 0.500]",0.4,0.5,0.5,0.5,0.5,0.5
+baseline,tp1_classico,"TP1 classico, todos os cortes",1,0.5824,0.503,0.0,"[0.452, 0.558]",0.396,0.436,0.555,0.474,0.59,0.461
+baseline,tp1_todos_cortes,"TP1 classico, todos os cortes (3 sem.)",3,0.5823,0.502,0.002,"[0.451, 0.557]",0.398,0.425,0.554,0.476,0.596,0.461
+congelado,resnet50__frozen,ResNet50 ImageNet congelado,3,0.6921,0.656,0.011,"[0.612, 0.709]",0.545,0.612,0.612,0.653,0.747,0.657
+congelado,dinov2s__frozen,DINOv2-S congelado,3,0.7009,0.67,0.004,"[0.631, 0.714]",0.525,0.808,0.569,0.656,0.703,0.613
+congelado,radimagenet__frozen,RadImageNet-ResNet50 congelado,3,0.6536,0.612,0.013,"[0.560, 0.657]",0.476,0.618,0.557,0.647,0.619,0.617
+principal,resnet50__ft_const_full,ResNet50 FT const,3,0.6654,0.632,0.007,"[0.595, 0.673]",0.462,0.664,0.583,0.572,0.712,0.627
+principal,resnet50__ft_cosine_full,ResNet50 FT cosseno,3,0.6576,0.637,0.025,"[0.600, 0.676]",0.479,0.708,0.569,0.561,0.728,0.618
+principal,resnet50__ft_cosine_gradual_full,ResNet50 FT cosseno+gradual,3,0.6737,0.643,0.003,"[0.606, 0.682]",0.479,0.726,0.567,0.567,0.728,0.627
+principal,resnet50__ft_cosine_gradual_full_aug-none,"ResNet50 FT cosseno+gradual, sem aumento",3,0.6338,0.609,0.005,"[0.560, 0.657]",0.464,0.663,0.51,0.636,0.677,0.562
+principal,resnet50__ft_cosine_gradual_full_aug-alt,"ResNet50 FT cosseno+gradual, aumento alt",3,0.6918,0.651,0.004,"[0.617, 0.689]",0.468,0.735,0.577,0.579,0.736,0.63
+principal,dinov2s__ft_cosine_llrd_full,DINOv2-S FT cosseno+LLRD,3,0.6641,0.648,0.005,"[0.609, 0.687]",0.459,0.737,0.571,0.604,0.73,0.596
+principal,radimagenet__ft_cosine_gradual_full,RadImageNet-ResNet50 FT cosseno+gradual,3,0.6968,0.668,0.005,"[0.634, 0.706]",0.52,0.83,0.55,0.603,0.736,0.621

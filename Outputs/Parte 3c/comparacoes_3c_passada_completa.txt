@@ -1,0 +1,5 @@
+A,B,dif_AUC,IC95,p_bootstrap,p_Holm
+resnet50__ft_const_full,resnet50__ft_const_r8 (so semente 0),-0.037,"[-0.077, 0.006]",0.090,0.180
+resnet50__ft_const_full,resnet50__ft_const_r8,-0.037,"[-0.069, -0.003]",0.036,0.108
+resnet50__ft_const_full,resnet50__frozen,-0.029,"[-0.081, 0.021]",0.282,0.282
+resnet50__ft_const_full,tp1_classico,0.126,"[0.060, 0.195]",<0.001,<0.001

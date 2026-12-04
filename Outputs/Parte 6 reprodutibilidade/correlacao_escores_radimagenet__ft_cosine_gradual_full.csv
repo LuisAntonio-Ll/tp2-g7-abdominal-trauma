@@ -1,0 +1,6 @@
+,bowel,extravasation,kidney,liver,spleen
+bowel,1.0,0.275,0.178,0.298,0.607
+extravasation,0.275,1.0,0.256,0.307,0.223
+kidney,0.178,0.256,1.0,0.592,0.43
+liver,0.298,0.307,0.592,1.0,0.558
+spleen,0.607,0.223,0.43,0.558,1.0

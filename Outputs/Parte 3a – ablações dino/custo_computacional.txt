@@ -1,0 +1,7 @@
+config,seed,segundos_treino,melhor_val_sub_AUC,params_M,gpu
+dinov2s__ft_const_r8,0,985,0.5975,21.6,Tesla T4
+dinov2s__ft_const_r8,1,974,0.6024,21.6,Tesla T4
+dinov2s__ft_const_r8,2,965,0.6513,21.6,Tesla T4
+dinov2s__ft_cosine_llrd_r8,0,953,0.6741,21.6,Tesla T4
+dinov2s__ft_cosine_llrd_r8,1,962,0.6771,21.6,Tesla T4
+dinov2s__ft_cosine_llrd_r8,2,951,0.6691,21.6,Tesla T4

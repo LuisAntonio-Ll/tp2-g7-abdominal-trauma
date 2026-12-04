@@ -1,0 +1,205 @@
+modelo,estrato,orgao,n_pos,AUC,IC95,n_pac
+RadImageNet-ResNet50 FT cosseno+gradual,grau baixo,kidney,24,0.657,"[0.527, 0.781]",
+RadImageNet-ResNet50 FT cosseno+gradual,grau alto,kidney,14,0.784,"[0.661, 0.887]",
+RadImageNet-ResNet50 FT cosseno+gradual,grau baixo,liver,42,0.785,"[0.719, 0.849]",
+RadImageNet-ResNet50 FT cosseno+gradual,grau alto,liver,9,0.674,"[0.512, 0.833]",
+RadImageNet-ResNet50 FT cosseno+gradual,grau baixo,spleen,31,0.639,"[0.549, 0.725]",
+RadImageNet-ResNet50 FT cosseno+gradual,grau alto,spleen,25,0.73,"[0.599, 0.832]",
+ResNet50 FT cosseno+gradual,grau baixo,kidney,24,0.642,"[0.530, 0.753]",
+ResNet50 FT cosseno+gradual,grau alto,kidney,14,0.662,"[0.500, 0.807]",
+ResNet50 FT cosseno+gradual,grau baixo,liver,42,0.768,"[0.688, 0.845]",
+ResNet50 FT cosseno+gradual,grau alto,liver,9,0.678,"[0.480, 0.879]",
+ResNet50 FT cosseno+gradual,grau baixo,spleen,31,0.62,"[0.532, 0.715]",
+ResNet50 FT cosseno+gradual,grau alto,spleen,25,0.735,"[0.641, 0.821]",
+DINOv2-S FT cosseno+LLRD,grau baixo,kidney,24,0.695,"[0.590, 0.791]",
+DINOv2-S FT cosseno+LLRD,grau alto,kidney,14,0.691,"[0.566, 0.804]",
+DINOv2-S FT cosseno+LLRD,grau baixo,liver,42,0.745,"[0.671, 0.819]",
+DINOv2-S FT cosseno+LLRD,grau alto,liver,9,0.745,"[0.581, 0.918]",
+DINOv2-S FT cosseno+LLRD,grau baixo,spleen,31,0.573,"[0.473, 0.672]",
+DINOv2-S FT cosseno+LLRD,grau alto,spleen,25,0.722,"[0.606, 0.816]",
+DINOv2-S congelado,grau baixo,kidney,24,0.699,"[0.572, 0.810]",
+DINOv2-S congelado,grau alto,kidney,14,0.912,"[0.851, 0.963]",
+DINOv2-S congelado,grau baixo,liver,42,0.723,"[0.654, 0.796]",
+DINOv2-S congelado,grau alto,liver,9,0.778,"[0.617, 0.920]",
+DINOv2-S congelado,grau baixo,spleen,31,0.582,"[0.482, 0.675]",
+DINOv2-S congelado,grau alto,spleen,25,0.744,"[0.629, 0.845]",
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),bowel,2,0.952,"[0.898, 0.994]",159.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),extravasation,8,0.516,"[0.347, 0.699]",159.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),kidney,16,0.66,"[0.523, 0.786]",159.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),liver,11,0.765,"[0.583, 0.889]",159.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),spleen,14,0.65,"[0.517, 0.771]",159.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 2,bowel,4,0.765,"[0.580, 0.977]",158.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 2,extravasation,11,0.651,"[0.465, 0.811]",158.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 2,kidney,13,0.622,"[0.399, 0.812]",158.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 2,liver,25,0.758,"[0.650, 0.846]",158.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 2,spleen,18,0.682,"[0.535, 0.819]",158.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),bowel,5,0.838,"[0.758, 0.918]",156.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),extravasation,10,0.462,"[0.307, 0.622]",156.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),kidney,9,0.829,"[0.698, 0.935]",156.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),liver,15,0.763,"[0.643, 0.871]",156.0
+RadImageNet-ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),spleen,24,0.708,"[0.577, 0.821]",156.0
+RadImageNet-ResNet50 FT cosseno+gradual,1 serie,bowel,5,0.859,"[0.771, 0.945]",235.0
+RadImageNet-ResNet50 FT cosseno+gradual,1 serie,extravasation,14,0.548,"[0.385, 0.730]",235.0
+RadImageNet-ResNet50 FT cosseno+gradual,1 serie,kidney,15,0.611,"[0.471, 0.739]",235.0
+RadImageNet-ResNet50 FT cosseno+gradual,1 serie,liver,22,0.638,"[0.516, 0.762]",235.0
+RadImageNet-ResNet50 FT cosseno+gradual,1 serie,spleen,28,0.66,"[0.546, 0.766]",235.0
+RadImageNet-ResNet50 FT cosseno+gradual,>=2 series,bowel,6,0.813,"[0.671, 0.922]",238.0
+RadImageNet-ResNet50 FT cosseno+gradual,>=2 series,extravasation,15,0.574,"[0.460, 0.692]",238.0
+RadImageNet-ResNet50 FT cosseno+gradual,>=2 series,kidney,23,0.765,"[0.643, 0.876]",238.0
+RadImageNet-ResNet50 FT cosseno+gradual,>=2 series,liver,29,0.852,"[0.794, 0.900]",238.0
+RadImageNet-ResNet50 FT cosseno+gradual,>=2 series,spleen,28,0.701,"[0.611, 0.785]",238.0
+RadImageNet-ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,bowel,1,0.588,"[0.412, 0.735]",35.0
+RadImageNet-ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,extravasation,2,0.545,"[0.375, 0.719]",35.0
+RadImageNet-ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,kidney,8,0.745,"[0.530, 0.913]",35.0
+RadImageNet-ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,liver,2,0.97,"[0.903, 1.000]",35.0
+RadImageNet-ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,spleen,5,0.753,"[0.500, 0.944]",35.0
+RadImageNet-ResNet50 FT cosseno+gradual,sem orgao incompleto,bowel,10,0.854,"[0.775, 0.928]",438.0
+RadImageNet-ResNet50 FT cosseno+gradual,sem orgao incompleto,extravasation,27,0.551,"[0.455, 0.651]",438.0
+RadImageNet-ResNet50 FT cosseno+gradual,sem orgao incompleto,kidney,30,0.669,"[0.552, 0.767]",438.0
+RadImageNet-ResNet50 FT cosseno+gradual,sem orgao incompleto,liver,49,0.757,"[0.689, 0.823]",438.0
+RadImageNet-ResNet50 FT cosseno+gradual,sem orgao incompleto,spleen,51,0.675,"[0.593, 0.750]",438.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),bowel,2,0.895,"[0.772, 0.994]",159.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),extravasation,8,0.536,"[0.332, 0.738]",159.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),kidney,16,0.663,"[0.520, 0.783]",159.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),liver,11,0.735,"[0.559, 0.877]",159.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 1 (baixo),spleen,14,0.608,"[0.467, 0.757]",159.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 2,bowel,4,0.648,"[0.390, 0.930]",158.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 2,extravasation,11,0.756,"[0.634, 0.856]",158.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 2,kidney,13,0.629,"[0.427, 0.803]",158.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 2,liver,25,0.775,"[0.647, 0.881]",158.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 2,spleen,18,0.773,"[0.659, 0.879]",158.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),bowel,5,0.735,"[0.565, 0.890]",156.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),extravasation,10,0.37,"[0.211, 0.543]",156.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),kidney,9,0.622,"[0.463, 0.756]",156.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),liver,15,0.733,"[0.611, 0.842]",156.0
+ResNet50 FT cosseno+gradual,HU aorta tercil 3 (alto),spleen,24,0.636,"[0.527, 0.746]",156.0
+ResNet50 FT cosseno+gradual,1 serie,bowel,5,0.865,"[0.751, 0.966]",235.0
+ResNet50 FT cosseno+gradual,1 serie,extravasation,14,0.635,"[0.481, 0.773]",235.0
+ResNet50 FT cosseno+gradual,1 serie,kidney,15,0.636,"[0.528, 0.742]",235.0
+ResNet50 FT cosseno+gradual,1 serie,liver,22,0.617,"[0.487, 0.740]",235.0
+ResNet50 FT cosseno+gradual,1 serie,spleen,28,0.659,"[0.551, 0.758]",235.0
+ResNet50 FT cosseno+gradual,>=2 series,bowel,6,0.637,"[0.420, 0.856]",238.0
+ResNet50 FT cosseno+gradual,>=2 series,extravasation,15,0.517,"[0.382, 0.663]",238.0
+ResNet50 FT cosseno+gradual,>=2 series,kidney,23,0.657,"[0.526, 0.785]",238.0
+ResNet50 FT cosseno+gradual,>=2 series,liver,29,0.851,"[0.783, 0.917]",238.0
+ResNet50 FT cosseno+gradual,>=2 series,spleen,28,0.682,"[0.589, 0.779]",238.0
+ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,bowel,1,0.441,"[0.265, 0.606]",35.0
+ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,extravasation,2,0.455,"[0.147, 0.765]",35.0
+ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,kidney,8,0.458,"[0.194, 0.702]",35.0
+ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,liver,2,0.909,"[0.765, 1.000]",35.0
+ResNet50 FT cosseno+gradual,orgao incompleto em alguma serie,spleen,5,0.633,"[0.306, 0.958]",35.0
+ResNet50 FT cosseno+gradual,sem orgao incompleto,bowel,10,0.765,"[0.631, 0.881]",438.0
+ResNet50 FT cosseno+gradual,sem orgao incompleto,extravasation,27,0.58,"[0.483, 0.682]",438.0
+ResNet50 FT cosseno+gradual,sem orgao incompleto,kidney,30,0.667,"[0.561, 0.758]",438.0
+ResNet50 FT cosseno+gradual,sem orgao incompleto,liver,49,0.748,"[0.668, 0.821]",438.0
+ResNet50 FT cosseno+gradual,sem orgao incompleto,spleen,51,0.674,"[0.595, 0.745]",438.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 1 (baixo),bowel,2,0.924,"[0.835, 0.987]",159.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 1 (baixo),extravasation,8,0.511,"[0.308, 0.712]",159.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 1 (baixo),kidney,16,0.689,"[0.563, 0.802]",159.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 1 (baixo),liver,11,0.744,"[0.597, 0.878]",159.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 1 (baixo),spleen,14,0.569,"[0.414, 0.728]",159.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 2,bowel,4,0.672,"[0.405, 0.955]",158.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 2,extravasation,11,0.591,"[0.405, 0.778]",158.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 2,kidney,13,0.702,"[0.540, 0.835]",158.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 2,liver,25,0.73,"[0.609, 0.832]",158.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 2,spleen,18,0.699,"[0.570, 0.815]",158.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 3 (alto),bowel,5,0.763,"[0.489, 0.955]",156.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 3 (alto),extravasation,10,0.529,"[0.325, 0.706]",156.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 3 (alto),kidney,9,0.672,"[0.521, 0.811]",156.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 3 (alto),liver,15,0.748,"[0.637, 0.856]",156.0
+DINOv2-S FT cosseno+LLRD,HU aorta tercil 3 (alto),spleen,24,0.641,"[0.494, 0.762]",156.0
+DINOv2-S FT cosseno+LLRD,1 serie,bowel,5,0.872,"[0.779, 0.978]",235.0
+DINOv2-S FT cosseno+LLRD,1 serie,extravasation,14,0.625,"[0.470, 0.786]",235.0
+DINOv2-S FT cosseno+LLRD,1 serie,kidney,15,0.728,"[0.626, 0.825]",235.0
+DINOv2-S FT cosseno+LLRD,1 serie,liver,22,0.674,"[0.549, 0.778]",235.0
+DINOv2-S FT cosseno+LLRD,1 serie,spleen,28,0.64,"[0.522, 0.749]",235.0
+DINOv2-S FT cosseno+LLRD,>=2 series,bowel,6,0.676,"[0.400, 0.936]",238.0
+DINOv2-S FT cosseno+LLRD,>=2 series,extravasation,15,0.494,"[0.362, 0.627]",238.0
+DINOv2-S FT cosseno+LLRD,>=2 series,kidney,23,0.673,"[0.565, 0.777]",238.0
+DINOv2-S FT cosseno+LLRD,>=2 series,liver,29,0.799,"[0.724, 0.870]",238.0
+DINOv2-S FT cosseno+LLRD,>=2 series,spleen,28,0.643,"[0.530, 0.749]",238.0
+DINOv2-S FT cosseno+LLRD,orgao incompleto em alguma serie,bowel,1,0.412,"[0.265, 0.576]",35.0
+DINOv2-S FT cosseno+LLRD,orgao incompleto em alguma serie,extravasation,2,0.515,"[0.123, 0.882]",35.0
+DINOv2-S FT cosseno+LLRD,orgao incompleto em alguma serie,kidney,8,0.505,"[0.266, 0.750]",35.0
+DINOv2-S FT cosseno+LLRD,orgao incompleto em alguma serie,liver,2,0.742,"[0.485, 0.941]",35.0
+DINOv2-S FT cosseno+LLRD,orgao incompleto em alguma serie,spleen,5,0.66,"[0.312, 0.968]",35.0
+DINOv2-S FT cosseno+LLRD,sem orgao incompleto,bowel,10,0.804,"[0.653, 0.921]",438.0
+DINOv2-S FT cosseno+LLRD,sem orgao incompleto,extravasation,27,0.547,"[0.445, 0.650]",438.0
+DINOv2-S FT cosseno+LLRD,sem orgao incompleto,kidney,30,0.724,"[0.638, 0.801]",438.0
+DINOv2-S FT cosseno+LLRD,sem orgao incompleto,liver,49,0.744,"[0.663, 0.813]",438.0
+DINOv2-S FT cosseno+LLRD,sem orgao incompleto,spleen,51,0.636,"[0.556, 0.716]",438.0
+DINOv2-S congelado,HU aorta tercil 1 (baixo),bowel,2,0.924,"[0.857, 0.975]",159.0
+DINOv2-S congelado,HU aorta tercil 1 (baixo),extravasation,8,0.341,"[0.169, 0.536]",159.0
+DINOv2-S congelado,HU aorta tercil 1 (baixo),kidney,16,0.801,"[0.669, 0.904]",159.0
+DINOv2-S congelado,HU aorta tercil 1 (baixo),liver,11,0.819,"[0.696, 0.922]",159.0
+DINOv2-S congelado,HU aorta tercil 1 (baixo),spleen,14,0.551,"[0.409, 0.699]",159.0
+DINOv2-S congelado,HU aorta tercil 2,bowel,4,0.755,"[0.617, 0.852]",158.0
+DINOv2-S congelado,HU aorta tercil 2,extravasation,11,0.682,"[0.479, 0.876]",158.0
+DINOv2-S congelado,HU aorta tercil 2,kidney,13,0.745,"[0.564, 0.892]",158.0
+DINOv2-S congelado,HU aorta tercil 2,liver,25,0.686,"[0.563, 0.802]",158.0
+DINOv2-S congelado,HU aorta tercil 2,spleen,18,0.642,"[0.472, 0.786]",158.0
+DINOv2-S congelado,HU aorta tercil 3 (alto),bowel,5,0.803,"[0.654, 0.918]",156.0
+DINOv2-S congelado,HU aorta tercil 3 (alto),extravasation,10,0.61,"[0.414, 0.782]",156.0
+DINOv2-S congelado,HU aorta tercil 3 (alto),kidney,9,0.779,"[0.574, 0.935]",156.0
+DINOv2-S congelado,HU aorta tercil 3 (alto),liver,15,0.724,"[0.617, 0.828]",156.0
+DINOv2-S congelado,HU aorta tercil 3 (alto),spleen,24,0.734,"[0.620, 0.837]",156.0
+DINOv2-S congelado,1 serie,bowel,5,0.792,"[0.644, 0.921]",235.0
+DINOv2-S congelado,1 serie,extravasation,14,0.64,"[0.454, 0.817]",235.0
+DINOv2-S congelado,1 serie,kidney,15,0.755,"[0.621, 0.872]",235.0
+DINOv2-S congelado,1 serie,liver,22,0.679,"[0.585, 0.776]",235.0
+DINOv2-S congelado,1 serie,spleen,28,0.641,"[0.533, 0.748]",235.0
+DINOv2-S congelado,>=2 series,bowel,6,0.825,"[0.712, 0.911]",238.0
+DINOv2-S congelado,>=2 series,extravasation,15,0.497,"[0.328, 0.662]",238.0
+DINOv2-S congelado,>=2 series,kidney,23,0.804,"[0.693, 0.907]",238.0
+DINOv2-S congelado,>=2 series,liver,29,0.778,"[0.684, 0.863]",238.0
+DINOv2-S congelado,>=2 series,spleen,28,0.668,"[0.556, 0.764]",238.0
+DINOv2-S congelado,orgao incompleto em alguma serie,bowel,1,0.824,"[0.697, 0.941]",35.0
+DINOv2-S congelado,orgao incompleto em alguma serie,extravasation,2,0.561,"[0.088, 1.000]",35.0
+DINOv2-S congelado,orgao incompleto em alguma serie,kidney,8,0.602,"[0.345, 0.842]",35.0
+DINOv2-S congelado,orgao incompleto em alguma serie,liver,2,0.773,"[0.545, 0.941]",35.0
+DINOv2-S congelado,orgao incompleto em alguma serie,spleen,5,0.46,"[0.097, 0.813]",35.0
+DINOv2-S congelado,sem orgao incompleto,bowel,10,0.809,"[0.713, 0.895]",438.0
+DINOv2-S congelado,sem orgao incompleto,extravasation,27,0.568,"[0.446, 0.689]",438.0
+DINOv2-S congelado,sem orgao incompleto,kidney,30,0.791,"[0.688, 0.873]",438.0
+DINOv2-S congelado,sem orgao incompleto,liver,49,0.735,"[0.662, 0.800]",438.0
+DINOv2-S congelado,sem orgao incompleto,spleen,51,0.669,"[0.587, 0.738]",438.0
+RadImageNet-ResNet50 FT cosseno+gradual,lesao isolada,bowel,7,0.801,"[0.713, 0.890]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao multipla,bowel,4,0.896,"[0.746, 0.991]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao isolada,extravasation,14,0.547,"[0.416, 0.690]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao multipla,extravasation,15,0.553,"[0.418, 0.686]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao isolada,kidney,21,0.702,"[0.588, 0.799]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao multipla,kidney,17,0.707,"[0.545, 0.845]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao isolada,liver,28,0.737,"[0.637, 0.829]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao multipla,liver,23,0.8,"[0.727, 0.872]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao isolada,spleen,33,0.653,"[0.555, 0.751]",
+RadImageNet-ResNet50 FT cosseno+gradual,lesao multipla,spleen,23,0.718,"[0.609, 0.814]",
+ResNet50 FT cosseno+gradual,lesao isolada,bowel,7,0.723,"[0.547, 0.899]",
+ResNet50 FT cosseno+gradual,lesao multipla,bowel,4,0.754,"[0.527, 0.912]",
+ResNet50 FT cosseno+gradual,lesao isolada,extravasation,14,0.594,"[0.472, 0.730]",
+ResNet50 FT cosseno+gradual,lesao multipla,extravasation,15,0.55,"[0.379, 0.705]",
+ResNet50 FT cosseno+gradual,lesao isolada,kidney,21,0.661,"[0.539, 0.783]",
+ResNet50 FT cosseno+gradual,lesao multipla,kidney,17,0.635,"[0.504, 0.772]",
+ResNet50 FT cosseno+gradual,lesao isolada,liver,28,0.696,"[0.569, 0.803]",
+ResNet50 FT cosseno+gradual,lesao multipla,liver,23,0.821,"[0.747, 0.889]",
+ResNet50 FT cosseno+gradual,lesao isolada,spleen,33,0.659,"[0.560, 0.752]",
+ResNet50 FT cosseno+gradual,lesao multipla,spleen,23,0.69,"[0.598, 0.778]",
+DINOv2-S FT cosseno+LLRD,lesao isolada,bowel,7,0.776,"[0.609, 0.921]",
+DINOv2-S FT cosseno+LLRD,lesao multipla,bowel,4,0.758,"[0.313, 0.978]",
+DINOv2-S FT cosseno+LLRD,lesao isolada,extravasation,14,0.659,"[0.548, 0.772]",
+DINOv2-S FT cosseno+LLRD,lesao multipla,extravasation,15,0.441,"[0.305, 0.602]",
+DINOv2-S FT cosseno+LLRD,lesao isolada,kidney,21,0.701,"[0.595, 0.791]",
+DINOv2-S FT cosseno+LLRD,lesao multipla,kidney,17,0.684,"[0.546, 0.805]",
+DINOv2-S FT cosseno+LLRD,lesao isolada,liver,28,0.707,"[0.597, 0.809]",
+DINOv2-S FT cosseno+LLRD,lesao multipla,liver,23,0.791,"[0.712, 0.859]",
+DINOv2-S FT cosseno+LLRD,lesao isolada,spleen,33,0.609,"[0.500, 0.711]",
+DINOv2-S FT cosseno+LLRD,lesao multipla,spleen,23,0.683,"[0.578, 0.783]",
+DINOv2-S congelado,lesao isolada,bowel,7,0.79,"[0.678, 0.896]",
+DINOv2-S congelado,lesao multipla,bowel,4,0.845,"[0.736, 0.938]",
+DINOv2-S congelado,lesao isolada,extravasation,14,0.644,"[0.456, 0.829]",
+DINOv2-S congelado,lesao multipla,extravasation,15,0.498,"[0.366, 0.645]",
+DINOv2-S congelado,lesao isolada,kidney,21,0.781,"[0.658, 0.880]",
+DINOv2-S congelado,lesao multipla,kidney,17,0.773,"[0.629, 0.889]",
+DINOv2-S congelado,lesao isolada,liver,28,0.691,"[0.607, 0.779]",
+DINOv2-S congelado,lesao multipla,liver,23,0.784,"[0.694, 0.862]",
+DINOv2-S congelado,lesao isolada,spleen,33,0.602,"[0.496, 0.702]",
+DINOv2-S congelado,lesao multipla,spleen,23,0.729,"[0.617, 0.833]",

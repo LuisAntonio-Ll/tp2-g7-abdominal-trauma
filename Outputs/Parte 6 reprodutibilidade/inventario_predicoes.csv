@@ -1,0 +1,26 @@
+config,rotulo,grupo,origem,sementes,pasta
+trivial,Trivial (prevalencia),baseline,nb1,0,/kaggle/input/notebooks/luisll00p/parte-1-tp2-abdominal-trauma-congelamento
+tp1_classico,"TP1 classico, todos os cortes",baseline,nb1,0,/kaggle/input/notebooks/luisll00p/parte-1-tp2-abdominal-trauma-congelamento
+tp1_todos_cortes,"TP1 classico, todos os cortes (3 sem.)",baseline,nb2b,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-2b-tp2-abdominal-trauma-tp1-retreinado
+tp1_5cortes,"TP1 classico, 5 cortes (protocolo TP1)",suplementar,nb2b,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-2b-tp2-abdominal-trauma-tp1-retreinado
+resnet50__frozen,ResNet50 ImageNet congelado,congelado,nb1,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-1-tp2-abdominal-trauma-congelamento
+dinov2s__frozen,DINOv2-S congelado,congelado,nb1,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-1-tp2-abdominal-trauma-congelamento
+radimagenet__frozen,RadImageNet-ResNet50 congelado,congelado,nb4 frozen,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-4-frozen-tp-2-abdominal-trauma
+resnet50__ft_const_full,ResNet50 FT const,principal,3c (s0 Luis; s1-2 colega),"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3c-tp2-abdominal-trauma
+resnet50__ft_cosine_full,ResNet50 FT cosseno,principal,3a completo (colega),"0,1,2",/kaggle/input/notebooks/mariaisabellee/3a-completo
+resnet50__ft_cosine_gradual_full,ResNet50 FT cosseno+gradual,principal,3b completo (colega),"0,1,2",/kaggle/input/notebooks/mariaisabellee/3b-completo-gradual
+resnet50__ft_cosine_gradual_full_aug-none,"ResNet50 FT cosseno+gradual, sem aumento",principal,3b aumento none completo (colega),"0,1,2",/kaggle/input/notebooks/mariaisabellee/3b-aumento-none-completo
+resnet50__ft_cosine_gradual_full_aug-alt,"ResNet50 FT cosseno+gradual, aumento alt",principal,3b aumento alt completo (Luis),"0,1,2",/kaggle/input/notebooks/luisll00p/3b-aumento-alt-completo
+dinov2s__ft_cosine_llrd_full,DINOv2-S FT cosseno+LLRD,principal,3a dino completo (colega),"0,1,2",/kaggle/input/notebooks/mariaisabellee/3a-dino-completo
+radimagenet__ft_cosine_gradual_full,RadImageNet-ResNet50 FT cosseno+gradual,principal,4 RadImageNet completo (colega),"0,1,2",/kaggle/input/notebooks/mariaisabellee/4-radnet-fine-tunning
+resnet50__ft_const,ResNet50 FT const (REPS=4),suplementar,nb2,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-2-tp2-abdominal-trauma-fine-tunning
+dinov2s__ft_const,DINOv2-S FT const (REPS=4),suplementar,nb2,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-2-tp2-abdominal-trauma-fine-tunning
+resnet50__ft_const_r8,ResNet50 FT const (REPS=8),suplementar,3a,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3a-tp2-abdominal-trauma-abla-es
+resnet50__ft_cosine_r8,ResNet50 FT cosseno (REPS=8),suplementar,3a,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3a-tp2-abdominal-trauma-abla-es
+resnet50__ft_cosine_llrd_r8,ResNet50 FT cosseno+LLRD (REPS=8),suplementar,3a,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3a-tp2-abdominal-trauma-abla-es
+resnet50__ft_cosine_gradual_r8,ResNet50 FT cosseno+gradual (REPS=8),suplementar,3b,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3b-tp2-abdominal-trauma-aumento-final
+resnet50__ft_const_r8_aug-none,ResNet50 FT const sem aumento (REPS=8),suplementar,3b,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3b-tp2-abdominal-trauma-aumento-final
+resnet50__ft_const_r8_aug-alt,ResNet50 FT const aumento alt (REPS=8),suplementar,3b,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3b-tp2-abdominal-trauma-aumento-final
+dinov2s__ft_const_r8,DINOv2-S FT const (REPS=8),suplementar,3a dino,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3a-tp2-abdominal-trauma-abla-es-dino
+dinov2s__ft_cosine_llrd_r8,DINOv2-S FT cosseno+LLRD (REPS=8),suplementar,3a dino,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-3a-tp2-abdominal-trauma-abla-es-dino
+radimagenet__ft_const_r8,RadImageNet FT const (REPS=8),suplementar,nb4 ft,"0,1,2",/kaggle/input/notebooks/luisll00p/parte-4-ft-tp-2-abdominal-trauma

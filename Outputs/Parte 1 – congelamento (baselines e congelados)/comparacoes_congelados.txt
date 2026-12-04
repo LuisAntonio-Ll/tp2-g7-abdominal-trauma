@@ -1,0 +1,4 @@
+A,B,dif_AUC,IC95,p_bootstrap
+resnet50__frozen,dinov2s__frozen,-0.015,"[-0.059, 0.032]",0.54
+resnet50__frozen,tp1_classico,0.154,"[0.090, 0.218]",0.0
+dinov2s__frozen,tp1_classico,0.169,"[0.114, 0.226]",0.0

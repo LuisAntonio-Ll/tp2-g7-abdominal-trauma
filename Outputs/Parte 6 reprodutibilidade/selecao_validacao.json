@@ -1,0 +1,4 @@
+{
+ "melhor_completo_val": "radimagenet__ft_cosine_gradual_full",
+ "melhor_resnet_completo_val": "resnet50__ft_cosine_gradual_full"
+}

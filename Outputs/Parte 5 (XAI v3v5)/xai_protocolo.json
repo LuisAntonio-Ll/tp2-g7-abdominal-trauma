@@ -1,0 +1,23 @@
+{
+ "criado_em": "2026-11-29 02:04:46",
+ "modelos": {
+  "dinov2s_ft": "dinov2s__ft_cosine_llrd_r8",
+  "resnet50_frozen": "resnet50__frozen"
+ },
+ "semente": 0,
+ "conjunto_exemplos": "teste (473 pacientes)",
+ "regra_pacientes": "por orgao e modelo, usando SO as probabilidades por paciente: p_lesao = 1 - p(saudavel). 2 VP (maior p_lesao entre positivos), 2 FN (menor p_lesao entre positivos), 2 FP (maior p_lesao entre negativos), 2 VN (menor p_lesao entre negativos); desempate pelo menor patient_id.",
+ "regra_corte": "para cada paciente, o corte (todas as series) com maior escore de lesao do orgao alvo segundo o proprio modelo",
+ "metodos": {
+  "gradcam": "Grad-CAM no ultimo bloco (ResNet: layer4 7x7; ViT: tokens do ultimo bloco 16x16), parte positiva",
+  "oclusao": "janela 32x32 passo 16, preenchimento = valor do ar (HU -1000) em cada canal, queda do escore, parte positiva"
+ },
+ "alvo": "escore de lesao do orgao = logsumexp(logits de lesao) - logit(saudavel)",
+ "metrica_quantitativa": "PRIMARIA: enriquecimento condicionado ao corpo = (massa do mapa no orgao / massa do mapa no corpo) / (area do orgao / area do corpo); 1 = sem informacao; SECUNDARIAS: precisao do top-10% (fracao dos 10% pixels mais altos do mapa que cai no orgao; referencia = area do orgao), enriquecimento sobre a imagem toda, acerto no pico; conjunto held-out (val+teste) com segmentacao; ate 5 cortes por (serie, orgao), area >= 2000 px a 512x512; IC95 por bootstrap de pacientes",
+ "linhas_de_base": [
+  "mapa uniforme no corpo (enriquecimento condicionado = 1)",
+  "prior central gaussiano",
+  "pesos aleatorizados (todo o modelo)"
+ ],
+ "sanidade": "aleatorizacao cumulativa de cima para baixo (cabeca, ultimos blocos ... primeiros); correlacao de Spearman com o mapa original"
+}

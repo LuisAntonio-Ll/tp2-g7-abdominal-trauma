@@ -1,0 +1,9 @@
+modelo,orgao,escore,n_unidades,n_pacientes,AUC_medio,IC95
+dinov2s_ft,bowel,AUC_modelo,32,22,0.551,"[0.452, 0.660]"
+dinov2s_ft,bowel,AUC_pesos_aleatorios,32,22,0.371,"[0.306, 0.435]"
+dinov2s_ft,extravasation,AUC_modelo,77,61,0.501,"[0.446, 0.560]"
+dinov2s_ft,extravasation,AUC_pesos_aleatorios,77,61,0.647,"[0.572, 0.712]"
+resnet50_ft,bowel,AUC_modelo,32,22,0.504,"[0.392, 0.615]"
+resnet50_ft,bowel,AUC_pesos_aleatorios,32,22,0.586,"[0.494, 0.675]"
+resnet50_ft,extravasation,AUC_modelo,77,61,0.569,"[0.506, 0.621]"
+resnet50_ft,extravasation,AUC_pesos_aleatorios,77,61,0.551,"[0.483, 0.614]"

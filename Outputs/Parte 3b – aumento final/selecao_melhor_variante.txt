@@ -1,0 +1,5 @@
+variante,AUC_val,escolhida
+resnet50__ft_const_r8,0.6915,True
+resnet50__ft_cosine_r8,0.6864,False
+resnet50__ft_cosine_llrd_r8,0.6775,False
+resnet50__ft_cosine_gradual_r8,0.6649,False

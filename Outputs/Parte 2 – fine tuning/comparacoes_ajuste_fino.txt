@@ -1,0 +1,2 @@
+A,B,dif_AUC,IC95,p_bootstrap
+resnet50__ft_const,dinov2s__ft_const,0.062,"[0.012, 0.109]",0.02

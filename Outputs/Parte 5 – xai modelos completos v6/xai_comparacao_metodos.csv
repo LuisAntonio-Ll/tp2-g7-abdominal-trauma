@@ -1,0 +1,7 @@
+modelo,orgao,dif_enriq_corpo_gradcam_menos_oclusao,IC95,p_bootstrap,p_Holm
+dinov2s_ft,kidney,0.099,"[-0.076, 0.275]",0.278,0.556
+dinov2s_ft,liver,0.066,"[-0.114, 0.246]",0.478,0.556
+dinov2s_ft,spleen,-0.186,"[-0.356, -0.031]",0.018,0.054
+resnet50_ft,kidney,0.298,"[0.135, 0.456]",<0.001,0.006
+resnet50_ft,liver,0.263,"[0.122, 0.399]",<0.001,0.006
+resnet50_ft,spleen,-0.54,"[-0.693, -0.390]",<0.001,0.006

@@ -1,0 +1,7 @@
+conjunto,log_loss_ponderada_competicao,AUC_media,bowel,extravasation,kidney,liver,spleen,any_injury
+val sem calibracao,0.668,0.6997,0.233,0.6027,0.8058,0.8986,0.9238,0.5443
+val calib. por orgao (ajuste),0.5782,0.7053,0.1627,0.5735,0.5784,0.6795,0.7255,0.7496
+val calib. conjunta (ajuste),0.5654,0.7031,0.1627,0.5908,0.5785,0.6809,0.7559,0.6237
+TESTE interno sem calibracao,0.6725,0.6709,0.213,0.6499,0.8745,0.7992,0.917,0.5812
+TESTE interno calib. por orgao,0.5957,0.6742,0.155,0.5962,0.6296,0.6179,0.7594,0.8161
+TESTE interno calib. conjunta,0.5895,0.6726,0.155,0.6224,0.6315,0.6214,0.8066,0.7003

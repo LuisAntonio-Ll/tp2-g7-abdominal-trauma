@@ -1,0 +1,2 @@
+A,B,dif_AUC,IC95,p_bootstrap,p_Holm
+radimagenet__ft_const_r8,resnet50__ft_const_r8,0.021,"[-0.017, 0.062]",0.310,0.310

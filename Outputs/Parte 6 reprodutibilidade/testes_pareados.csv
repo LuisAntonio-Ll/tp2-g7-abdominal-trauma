@@ -1,0 +1,24 @@
+familia,A,B,dif_AUC_A_menos_B,IC95,p_bootstrap,p_Holm,IC_exclui_0,cfg_A,cfg_B
+F1 ajuste fino ResNet (todos os dados),ResNet50 FT cosseno,ResNet50 FT const,0.005,"[-0.015, 0.024]",0.602,1.000,False,resnet50__ft_cosine_full,resnet50__ft_const_full
+F1 ajuste fino ResNet (todos os dados),ResNet50 FT cosseno+gradual,ResNet50 FT const,0.011,"[-0.009, 0.033]",0.270,0.810,False,resnet50__ft_cosine_gradual_full,resnet50__ft_const_full
+F1 ajuste fino ResNet (todos os dados),ResNet50 FT cosseno+gradual,ResNet50 FT cosseno,0.007,"[-0.018, 0.030]",0.562,1.000,False,resnet50__ft_cosine_gradual_full,resnet50__ft_cosine_full
+F2 aumento de dados (todos os dados),"ResNet50 FT cosseno+gradual, sem aumento",ResNet50 FT cosseno+gradual,-0.033,"[-0.071, 0.000]",0.054,0.108,False,resnet50__ft_cosine_gradual_full_aug-none,resnet50__ft_cosine_gradual_full
+F2 aumento de dados (todos os dados),"ResNet50 FT cosseno+gradual, aumento alt",ResNet50 FT cosseno+gradual,0.009,"[-0.006, 0.024]",0.222,0.222,False,resnet50__ft_cosine_gradual_full_aug-alt,resnet50__ft_cosine_gradual_full
+F2 aumento de dados (todos os dados),"ResNet50 FT cosseno+gradual, aumento alt","ResNet50 FT cosseno+gradual, sem aumento",0.042,"[0.002, 0.084]",0.034,0.102,True,resnet50__ft_cosine_gradual_full_aug-alt,resnet50__ft_cosine_gradual_full_aug-none
+F3 pre-treino e arquitetura (mesmo orcamento),RadImageNet-ResNet50 FT cosseno+gradual,ResNet50 FT cosseno+gradual,0.025,"[-0.012, 0.060]",0.152,0.456,False,radimagenet__ft_cosine_gradual_full,resnet50__ft_cosine_gradual_full
+F3 pre-treino e arquitetura (mesmo orcamento),DINOv2-S FT cosseno+LLRD,ResNet50 FT cosseno+gradual,0.004,"[-0.027, 0.034]",0.776,0.776,False,dinov2s__ft_cosine_llrd_full,resnet50__ft_cosine_gradual_full
+F3 pre-treino e arquitetura (mesmo orcamento),RadImageNet-ResNet50 FT cosseno+gradual,DINOv2-S FT cosseno+LLRD,0.021,"[-0.019, 0.061]",0.260,0.520,False,radimagenet__ft_cosine_gradual_full,dinov2s__ft_cosine_llrd_full
+F4 ajuste fino vs congelado,ResNet50 FT cosseno+gradual,ResNet50 ImageNet congelado,-0.014,"[-0.063, 0.033]",0.540,0.620,False,resnet50__ft_cosine_gradual_full,resnet50__frozen
+F4 ajuste fino vs congelado,DINOv2-S FT cosseno+LLRD,DINOv2-S congelado,-0.024,"[-0.069, 0.020]",0.310,0.620,False,dinov2s__ft_cosine_llrd_full,dinov2s__frozen
+F4 ajuste fino vs congelado,RadImageNet-ResNet50 FT cosseno+gradual,RadImageNet-ResNet50 congelado,0.058,"[0.009, 0.109]",0.018,0.054,True,radimagenet__ft_cosine_gradual_full,radimagenet__frozen
+F5 aprendizado profundo vs baselines do TP1,RadImageNet-ResNet50 FT cosseno+gradual,"TP1 classico, todos os cortes",0.165,"[0.106, 0.225]",<0.001,<0.001,True,radimagenet__ft_cosine_gradual_full,tp1_classico
+F5 aprendizado profundo vs baselines do TP1,RadImageNet-ResNet50 FT cosseno+gradual,"TP1 classico, todos os cortes (3 sem.)",0.166,"[0.110, 0.225]",<0.001,<0.001,True,radimagenet__ft_cosine_gradual_full,tp1_todos_cortes
+F5 aprendizado profundo vs baselines do TP1,RadImageNet-ResNet50 FT cosseno+gradual,Trivial (prevalencia),0.169,"[0.134, 0.206]",<0.001,<0.001,True,radimagenet__ft_cosine_gradual_full,trivial
+F5 aprendizado profundo vs baselines do TP1,ResNet50 ImageNet congelado,"TP1 classico, todos os cortes",0.154,"[0.090, 0.216]",<0.001,<0.001,True,resnet50__frozen,tp1_classico
+F5 aprendizado profundo vs baselines do TP1,DINOv2-S congelado,"TP1 classico, todos os cortes",0.168,"[0.113, 0.224]",<0.001,<0.001,True,dinov2s__frozen,tp1_classico
+F6 orcamento: todos os dados vs amostra (suplementar),ResNet50 FT const,ResNet50 FT const (REPS=8),-0.034,"[-0.061, -0.004]",0.022,0.132,True,resnet50__ft_const_full,resnet50__ft_const_r8
+F6 orcamento: todos os dados vs amostra (suplementar),ResNet50 FT cosseno,ResNet50 FT cosseno (REPS=8),-0.019,"[-0.056, 0.023]",0.294,0.852,False,resnet50__ft_cosine_full,resnet50__ft_cosine_r8
+F6 orcamento: todos os dados vs amostra (suplementar),ResNet50 FT cosseno+gradual,ResNet50 FT cosseno+gradual (REPS=8),-0.011,"[-0.049, 0.030]",0.594,0.852,False,resnet50__ft_cosine_gradual_full,resnet50__ft_cosine_gradual_r8
+F6 orcamento: todos os dados vs amostra (suplementar),DINOv2-S FT cosseno+LLRD,DINOv2-S FT cosseno+LLRD (REPS=8),-0.024,"[-0.055, 0.010]",0.170,0.830,False,dinov2s__ft_cosine_llrd_full,dinov2s__ft_cosine_llrd_r8
+F6 orcamento: todos os dados vs amostra (suplementar),RadImageNet-ResNet50 FT cosseno+gradual,RadImageNet FT const (REPS=8),-0.018,"[-0.043, 0.008]",0.166,0.830,False,radimagenet__ft_cosine_gradual_full,radimagenet__ft_const_r8
+F6 orcamento: todos os dados vs amostra (suplementar),ResNet50 FT const (REPS=8),ResNet50 FT const (REPS=4),0.01,"[-0.009, 0.029]",0.284,0.852,False,resnet50__ft_const_r8,resnet50__ft_const
