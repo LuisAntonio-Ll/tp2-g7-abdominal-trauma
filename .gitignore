@@ -1,8 +1,0 @@
-*.pt
-*.pth
-*.npz
-*.npy
-blocks*/
-ckpt/
-preds/
-__pycache__/
